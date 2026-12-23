@@ -74,11 +74,11 @@ The initial exploration identified the following characteristics:
 - No duplicate rows were detected.
 - The essential variables required for the research questions contain no detected missing values.
 - Two records have missing geographical coordinates.
-- Three records have missing States Parties ISO codes.
+- One record (ID 148, Jerusalem, site proposed by Jordan) has a missing States Parties ISO code. The preliminary exploration reported three because pandas' default settings read the valid ISO code `NA` (Namibia; IDs 1255 and 1430) as a missing value. The cleaning notebook reads the file with `keep_default_na=False`, which preserves these codes.
 - Several multilingual descriptions, image captions and video-related variables contain missing values.
 - The `End date` variable contains no populated values.
 
-The official dataset metadata reports temporal coverage ending in 2025, whereas the downloaded dataset contains inscription years up to 2026. This discrepancy will be examined during the data quality assessment.
+The official dataset metadata reports temporal coverage ending in 2025, whereas the downloaded dataset contains inscription years up to 2026. This discrepancy was examined during the data quality assessment: 25 records have an inscription year of 2026. They are retained, because no evidence supports a correction, and their status is documented as a metadata discrepancy.
 
 ## 5. Variable Selection
 
