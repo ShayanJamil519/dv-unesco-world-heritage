@@ -9,6 +9,7 @@ during the project in accordance with the course Learning Agreement.
 | ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
 | 00 - Project Idea and Research Questions   | Topic evaluation, project feasibility and research question selection                                                     | [View conversation](https://chatgpt.com/share/6b298ced-ffa4-83eb-9961-a5f3db65835c) |
 | 01 - Find and Preliminary Data Exploration | Dataset metadata interpretation, source and licence documentation, schema identification and preliminary data exploration | [View conversation](https://chatgpt.com/share/6b2a8564-c1c0-83ed-b90e-d14131a9be6f) |
+| 02 - Data Cleaning and Quality Assessment | Cleaning plan preparation, eight data-quality checks, Python and Pandas cleaning code, transformation documentation, before-and-after validation and Exercise 4 report preparation | [View conversation](https://chatgpt.com/share/6b2c3564-b520-83eb-9164-c209c76ebaf1) |
 
 ## AI Usage Declaration
 

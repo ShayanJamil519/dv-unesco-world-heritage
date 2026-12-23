@@ -31,6 +31,7 @@ See [Research Questions](documentation/research-questions.md).
 ## Exercises
 
 - [Exercise 1 - Learning Agreement](exercises/01-learning-agreement.md)
+- [Exercise 4 - Quality Assessment and Cleaning Report](exercises/04-cleaning-report.md)
 
 ## Generative AI Usage
 
