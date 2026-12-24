@@ -1,0 +1,16 @@
+region,category,property_count,region_total,within_region_pct
+Africa,Cultural,65,115,56.52173913043478
+Africa,Natural,45,115,39.130434782608695
+Africa,Mixed,5,115,4.3478260869565215
+Arab States,Cultural,91,102,89.2156862745098
+Arab States,Natural,8,102,7.8431372549019605
+Arab States,Mixed,3,102,2.941176470588235
+Asia and the Pacific,Cultural,228,313,72.84345047923323
+Asia and the Pacific,Natural,72,313,23.003194888178914
+Asia and the Pacific,Mixed,13,313,4.15335463258786
+Europe and North America,Cultural,500,588,85.03401360544217
+Europe and North America,Natural,75,588,12.755102040816327
+Europe and North America,Mixed,13,588,2.2108843537414966
+Latin America and the Caribbean,Cultural,107,155,69.03225806451613
+Latin America and the Caribbean,Natural,40,155,25.806451612903224
+Latin America and the Caribbean,Mixed,8,155,5.161290322580645

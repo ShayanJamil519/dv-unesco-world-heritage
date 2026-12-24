@@ -1,0 +1,246 @@
+region,inscription_year,annual_count,cumulative_count
+Africa,1978,3,3
+Africa,1979,4,7
+Africa,1980,7,14
+Africa,1981,5,19
+Africa,1982,3,22
+Africa,1983,2,24
+Africa,1984,3,27
+Africa,1985,1,28
+Africa,1986,2,30
+Africa,1987,2,32
+Africa,1988,3,35
+Africa,1989,2,37
+Africa,1990,1,38
+Africa,1991,2,40
+Africa,1992,0,40
+Africa,1993,0,40
+Africa,1994,2,42
+Africa,1995,0,42
+Africa,1996,2,44
+Africa,1997,2,46
+Africa,1998,0,46
+Africa,1999,4,50
+Africa,2000,3,53
+Africa,2001,4,57
+Africa,2002,0,57
+Africa,2003,3,60
+Africa,2004,3,63
+Africa,2005,2,65
+Africa,2006,5,70
+Africa,2007,4,74
+Africa,2008,2,76
+Africa,2009,2,78
+Africa,2010,0,78
+Africa,2011,4,82
+Africa,2012,4,86
+Africa,2013,2,88
+Africa,2014,1,89
+Africa,2015,0,89
+Africa,2016,1,90
+Africa,2017,3,93
+Africa,2018,2,95
+Africa,2019,1,96
+Africa,2020,0,96
+Africa,2021,2,98
+Africa,2022,0,98
+Africa,2023,5,103
+Africa,2024,5,108
+Africa,2025,4,112
+Africa,2026,3,115
+Arab States,1978,0,0
+Arab States,1979,9,9
+Arab States,1980,4,13
+Arab States,1981,2,15
+Arab States,1982,9,24
+Arab States,1983,0,24
+Arab States,1984,4,28
+Arab States,1985,6,34
+Arab States,1986,3,37
+Arab States,1987,2,39
+Arab States,1988,3,42
+Arab States,1989,1,43
+Arab States,1990,0,43
+Arab States,1991,0,43
+Arab States,1992,1,44
+Arab States,1993,1,45
+Arab States,1994,0,45
+Arab States,1995,0,45
+Arab States,1996,2,47
+Arab States,1997,3,50
+Arab States,1998,1,51
+Arab States,1999,0,51
+Arab States,2000,1,52
+Arab States,2001,1,53
+Arab States,2002,1,54
+Arab States,2003,2,56
+Arab States,2004,2,58
+Arab States,2005,2,60
+Arab States,2006,2,62
+Arab States,2007,1,63
+Arab States,2008,2,65
+Arab States,2009,0,65
+Arab States,2010,1,66
+Arab States,2011,4,70
+Arab States,2012,3,73
+Arab States,2013,1,74
+Arab States,2014,3,77
+Arab States,2015,2,79
+Arab States,2016,2,81
+Arab States,2017,1,82
+Arab States,2018,2,84
+Arab States,2019,2,86
+Arab States,2020,0,86
+Arab States,2021,2,88
+Arab States,2022,0,88
+Arab States,2023,5,93
+Arab States,2024,3,96
+Arab States,2025,1,97
+Arab States,2026,5,102
+Asia and the Pacific,1978,0,0
+Asia and the Pacific,1979,5,5
+Asia and the Pacific,1980,3,8
+Asia and the Pacific,1981,5,13
+Asia and the Pacific,1982,5,18
+Asia and the Pacific,1983,4,22
+Asia and the Pacific,1984,3,25
+Asia and the Pacific,1985,5,30
+Asia and the Pacific,1986,5,35
+Asia and the Pacific,1987,11,46
+Asia and the Pacific,1988,5,51
+Asia and the Pacific,1989,1,52
+Asia and the Pacific,1990,4,56
+Asia and the Pacific,1991,9,65
+Asia and the Pacific,1992,6,71
+Asia and the Pacific,1993,10,81
+Asia and the Pacific,1994,7,88
+Asia and the Pacific,1995,6,94
+Asia and the Pacific,1996,5,99
+Asia and the Pacific,1997,10,109
+Asia and the Pacific,1998,5,114
+Asia and the Pacific,1999,10,124
+Asia and the Pacific,2000,11,135
+Asia and the Pacific,2001,3,138
+Asia and the Pacific,2002,2,140
+Asia and the Pacific,2003,8,148
+Asia and the Pacific,2004,11,159
+Asia and the Pacific,2005,5,164
+Asia and the Pacific,2006,3,167
+Asia and the Pacific,2007,7,174
+Asia and the Pacific,2008,8,182
+Asia and the Pacific,2009,4,186
+Asia and the Pacific,2010,12,198
+Asia and the Pacific,2011,7,205
+Asia and the Pacific,2012,8,213
+Asia and the Pacific,2013,8,221
+Asia and the Pacific,2014,10,231
+Asia and the Pacific,2015,7,238
+Asia and the Pacific,2016,8,246
+Asia and the Pacific,2017,7,253
+Asia and the Pacific,2018,5,258
+Asia and the Pacific,2019,9,267
+Asia and the Pacific,2020,0,267
+Asia and the Pacific,2021,9,276
+Asia and the Pacific,2022,0,276
+Asia and the Pacific,2023,12,288
+Asia and the Pacific,2024,7,295
+Asia and the Pacific,2025,10,305
+Asia and the Pacific,2026,8,313
+Europe and North America,1978,7,7
+Europe and North America,1979,25,32
+Europe and North America,1980,10,42
+Europe and North America,1981,11,53
+Europe and North America,1982,3,56
+Europe and North America,1983,18,74
+Europe and North America,1984,10,84
+Europe and North America,1985,14,98
+Europe and North America,1986,17,115
+Europe and North America,1987,17,132
+Europe and North America,1988,12,144
+Europe and North America,1989,3,147
+Europe and North America,1990,8,155
+Europe and North America,1991,8,163
+Europe and North America,1992,12,175
+Europe and North America,1993,16,191
+Europe and North America,1994,15,206
+Europe and North America,1995,18,224
+Europe and North America,1996,25,249
+Europe and North America,1997,25,274
+Europe and North America,1998,21,295
+Europe and North America,1999,22,317
+Europe and North America,2000,34,351
+Europe and North America,2001,19,370
+Europe and North America,2002,4,374
+Europe and North America,2003,8,382
+Europe and North America,2004,14,396
+Europe and North America,2005,11,407
+Europe and North America,2006,5,412
+Europe and North America,2007,9,421
+Europe and North America,2008,12,433
+Europe and North America,2009,6,439
+Europe and North America,2010,5,444
+Europe and North America,2011,7,451
+Europe and North America,2012,10,461
+Europe and North America,2013,7,468
+Europe and North America,2014,10,478
+Europe and North America,2015,12,490
+Europe and North America,2016,6,496
+Europe and North America,2017,8,504
+Europe and North America,2018,8,512
+Europe and North America,2019,16,528
+Europe and North America,2020,0,528
+Europe and North America,2021,17,545
+Europe and North America,2022,0,545
+Europe and North America,2023,20,565
+Europe and North America,2024,8,573
+Europe and North America,2025,7,580
+Europe and North America,2026,8,588
+Latin America and the Caribbean,1978,2,2
+Latin America and the Caribbean,1979,2,4
+Latin America and the Caribbean,1980,3,7
+Latin America and the Caribbean,1981,3,10
+Latin America and the Caribbean,1982,4,14
+Latin America and the Caribbean,1983,5,19
+Latin America and the Caribbean,1984,2,21
+Latin America and the Caribbean,1985,4,25
+Latin America and the Caribbean,1986,2,27
+Latin America and the Caribbean,1987,9,36
+Latin America and the Caribbean,1988,4,40
+Latin America and the Caribbean,1989,0,40
+Latin America and the Caribbean,1990,3,43
+Latin America and the Caribbean,1991,3,46
+Latin America and the Caribbean,1992,1,47
+Latin America and the Caribbean,1993,6,53
+Latin America and the Caribbean,1994,4,57
+Latin America and the Caribbean,1995,5,62
+Latin America and the Caribbean,1996,3,65
+Latin America and the Caribbean,1997,5,70
+Latin America and the Caribbean,1998,3,73
+Latin America and the Caribbean,1999,12,85
+Latin America and the Caribbean,2000,12,97
+Latin America and the Caribbean,2001,4,101
+Latin America and the Caribbean,2002,2,103
+Latin America and the Caribbean,2003,3,106
+Latin America and the Caribbean,2004,2,108
+Latin America and the Caribbean,2005,4,112
+Latin America and the Caribbean,2006,3,115
+Latin America and the Caribbean,2007,1,116
+Latin America and the Caribbean,2008,3,119
+Latin America and the Caribbean,2009,1,120
+Latin America and the Caribbean,2010,3,123
+Latin America and the Caribbean,2011,3,126
+Latin America and the Caribbean,2012,1,127
+Latin America and the Caribbean,2013,1,128
+Latin America and the Caribbean,2014,2,130
+Latin America and the Caribbean,2015,3,133
+Latin America and the Caribbean,2016,4,137
+Latin America and the Caribbean,2017,2,139
+Latin America and the Caribbean,2018,2,141
+Latin America and the Caribbean,2019,1,142
+Latin America and the Caribbean,2020,0,142
+Latin America and the Caribbean,2021,4,146
+Latin America and the Caribbean,2022,0,146
+Latin America and the Caribbean,2023,3,149
+Latin America and the Caribbean,2024,1,150
+Latin America and the Caribbean,2025,4,154
+Latin America and the Caribbean,2026,1,155
