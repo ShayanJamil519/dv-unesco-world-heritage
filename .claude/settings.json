@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -iE '\\\\.\\(csv|json\\)$')",
+      "Bash(grep -o 'Arab States[^\"]\\\\{0,120\\\\}' notebooks/03-data-analysis.ipynb)"
+    ]
+  }
+}
