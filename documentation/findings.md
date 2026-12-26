@@ -72,8 +72,8 @@
 - By category: Natural 6.25% (15 of 240), Cultural 4.34% (43 of 991), Mixed 0% (0 of 42).
 - By region and category, the highest proportions are Arab States Cultural 27.47% (25 of 91) and Africa Natural 22.22% (10 of 45). Africa Cultural is 4.62% (3 of 65). All Arab States danger listings are Cultural.
 - Within-category comparison (denominator = properties of that region and category): Cultural is highest in Arab States (27.47%) and far lower elsewhere (Africa 4.62%, Latin America and the Caribbean 4.67%, Asia and the Pacific 1.75%, Europe and North America 1.20%). Natural is highest in Africa (22.22%, 10 of 45), then Latin America and the Caribbean (5.00%, 2 of 40), Asia and the Pacific (2.78%, 2 of 72), Europe and North America (1.33%, 1 of 75) and Arab States (0%, 0 of 8).
-- Natural exceeds Cultural in Africa, Asia and the Pacific, Europe and North America, and Latin America and the Caribbean; the reverse holds in Arab States. The gaps outside Africa are 0.13-1.03 percentage points, i.e. one or two properties.
-- Mixed: 0 of 42 properties in danger in every region (denominators 3-13 per region), so no regional pattern can be read for Mixed.
+- Natural exceeds Cultural in Africa, Asia and the Pacific, Europe and North America, and Latin America and the Caribbean; the reverse holds in Arab States. In Asia and the Pacific, Europe and North America, and Latin America and the Caribbean, the differences between Natural and Cultural danger-listed proportions are relatively small, ranging from approximately 0.13 to 1.03 percentage points. These differences should be interpreted cautiously because the category denominators differ.
+- None of the 42 Mixed properties across the five UNESCO regions are listed as being in danger (denominators 3-13 per region), so no regional pattern can be read for Mixed.
 
 ### Supporting evidence
 
