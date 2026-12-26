@@ -20,7 +20,7 @@ See [Research Questions](documentation/research-questions.md).
 - Dataset: World Heritage List (whc001)
 - Dataset URL: https://data.unesco.org/explore/dataset/whc001/information/
 
-## Planned Tools
+## Tools Used
 
 - Python
 - Pandas
@@ -32,6 +32,7 @@ See [Research Questions](documentation/research-questions.md).
 
 - [Exercise 1 - Learning Agreement](exercises/01-learning-agreement.md)
 - [Exercise 4 - Quality Assessment and Cleaning Report](exercises/04-cleaning-report.md)
+- [Exercise 7 - Tool Testing Log](exercises/07-tool-testing-log.md)
 
 ## Generative AI Usage
 

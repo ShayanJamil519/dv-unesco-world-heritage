@@ -220,18 +220,25 @@ Danger status describes the official list at the snapshot date. It does not meas
 
 The analysis will be implemented in `notebooks/03-data-analysis.ipynb`.
 
-| Repository location                  | Purpose                                   |
-| ------------------------------------ | ----------------------------------------- |
-| `data/raw/whc001.xlsx`               | Original dataset                          |
-| `data/cleaned/heritage_cleaned.xlsx` | Cleaned analytical input                  |
-| `notebooks/02-data-cleaning.ipynb`   | Cleaning and transformations              |
-| `notebooks/03-data-analysis.ipynb`   | Analysis and verification                 |
-| `data/chart-data/`                   | Question-specific chart-ready CSV files   |
-| `documentation/findings.md`          | Verified findings                         |
+| Repository location                  | Purpose                                 |
+| ------------------------------------ | --------------------------------------- |
+| `data/raw/whc001.xlsx`               | Original dataset                        |
+| `data/cleaned/heritage_cleaned.xlsx` | Cleaned analytical input                |
+| `notebooks/02-data-cleaning.ipynb`   | Cleaning and transformations            |
+| `notebooks/03-data-analysis.ipynb`   | Analysis and verification               |
+| `data/chart-data/`                   | Question-specific chart-ready CSV files |
+| `documentation/findings.md`          | Verified findings                       |
 
 Retain aggregation tables, filtering and exclusion records, independent calculations and validation results. Reproduce selected indicators directly from the raw Excel dataset using filters or pivot tables. Trace at least one final chart value back through the chart data and notebook to its source records. Preserve full calculation precision and round only for presentation.
 
-## 8. Methodology approval
+## 8. Visualization tools and selection (Visualize phase)
+
+- Tools: Datawrapper (online, unpublished charts, PNG export) and Matplotlib (`notebooks/04-data-visualization.ipynb`, run on the chart-ready CSVs in `data/chart-data/`).
+- Ten experimental charts (T01–T10) were tested and are retained in `visualizations/tests/`; the full record, with dates and reasons for keeping or dropping each, is in [Exercise 7](../exercises/07-tool-testing-log.md).
+- One chart was selected per question for refinement (Q4 has two): T02, T04, T06, T08 and T10. Selection considered accuracy of comparison, direct labelling of counts and denominators, and readability.
+- Final charts are in `visualizations/final/`: `q1-regional-distribution.png`, `q2_annual_inscriptions.png`, `q3_category_composition.png`, `q4_danger_by_region.png`, `q4_danger_by_region_category.png`.
+
+## 9. Methodology approval
 
 - [x] Confirm the cleaned dataset and analytical variables.
 - [x] Approve the selected methods, formulas and denominators for Q1–Q4.
@@ -239,10 +246,3 @@ Retain aggregation tables, filtering and exclusion records, independent calculat
 - [x] Review the inclusion criteria and limitations.
 - [x] Confirm independent verification procedures.
 - [x] Finalize the methodology before implementation.
-
-## 9. Deviations and additions
-
-- The notebook also exports `q2_peak_years.csv` (all tied peak years) and `q2_coverage_sensitivity.csv` (counts, shares, ranks and peak years with and without 2026) (the through-2025 comparison is computed in the notebook only and is not exported).
-- No unknown danger statuses were found, so every Q4 denominator equals its group total.
-- Excluding 2026 does not change the regional rankings or peak years.
-- The 25 records inscribed in 2026 have not yet been verified against the official UNESCO source.
