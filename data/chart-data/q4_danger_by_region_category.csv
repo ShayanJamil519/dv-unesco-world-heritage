@@ -1,16 +1,6 @@
-region,category,total_properties,known_status,unknown_status,in_danger_count,in_danger_pct
-Africa,Cultural,65,65,0,3,4.615384615384616
-Africa,Natural,45,45,0,10,22.22222222222222
-Africa,Mixed,5,5,0,0,0.0
-Arab States,Cultural,91,91,0,25,27.472527472527474
-Arab States,Natural,8,8,0,0,0.0
-Arab States,Mixed,3,3,0,0,0.0
-Asia and the Pacific,Cultural,228,228,0,4,1.7543859649122806
-Asia and the Pacific,Natural,72,72,0,2,2.7777777777777777
-Asia and the Pacific,Mixed,13,13,0,0,0.0
-Europe and North America,Cultural,500,500,0,6,1.2
-Europe and North America,Natural,75,75,0,1,1.3333333333333335
-Europe and North America,Mixed,13,13,0,0,0.0
-Latin America and the Caribbean,Cultural,107,107,0,5,4.672897196261682
-Latin America and the Caribbean,Natural,40,40,0,2,5.0
-Latin America and the Caribbean,Mixed,8,8,0,0,0.0
+region,Cultural,Natural,Mixed
+Africa,4.62,22.22,0.00
+Arab States,27.47,0.00,0.00
+Asia and the Pacific,1.75,2.78,0.00
+Europe and North America,1.20,1.33,0.00
+Latin America and the Caribbean,4.67,5.00,0.00

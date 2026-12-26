@@ -33,7 +33,7 @@
 ### Supporting evidence
 
 - Notebook sections "Q2 — Inscription patterns over time" (annual and cumulative tables, peak years, coverage sensitivity).
-- `data/chart-data/q2_annual_inscriptions.csv`, `q2_annual_inscriptions_through_2025.csv`, `q2_peak_years.csv`, `q2_coverage_sensitivity.csv`.
+- `data/chart-data/q2_annual_inscriptions_by_region.csv`, `q2_peak_years.csv`, `q2_coverage_sensitivity.csv`.
 - 2026 contributes 25 properties: Europe and North America 8, Asia and the Pacific 8, Arab States 5, Africa 3, Latin America and the Caribbean 1. Peak years are the same with and without 2026.
 
 ### Limitations
@@ -71,15 +71,20 @@
 - Arab States and Africa together hold 38 of the 58 danger-listed properties, from 217 properties in total.
 - By category: Natural 6.25% (15 of 240), Cultural 4.34% (43 of 991), Mixed 0% (0 of 42).
 - By region and category, the highest proportions are Arab States Cultural 27.47% (25 of 91) and Africa Natural 22.22% (10 of 45). Africa Cultural is 4.62% (3 of 65). All Arab States danger listings are Cultural.
+- Within-category comparison (denominator = properties of that region and category): Cultural is highest in Arab States (27.47%) and far lower elsewhere (Africa 4.62%, Latin America and the Caribbean 4.67%, Asia and the Pacific 1.75%, Europe and North America 1.20%). Natural is highest in Africa (22.22%, 10 of 45), then Latin America and the Caribbean (5.00%, 2 of 40), Asia and the Pacific (2.78%, 2 of 72), Europe and North America (1.33%, 1 of 75) and Arab States (0%, 0 of 8).
+- Natural exceeds Cultural in Africa, Asia and the Pacific, Europe and North America, and Latin America and the Caribbean; the reverse holds in Arab States. The gaps outside Africa are 0.13-1.03 percentage points, i.e. one or two properties.
+- Mixed: 0 of 42 properties in danger in every region (denominators 3-13 per region), so no regional pattern can be read for Mixed.
 
 ### Supporting evidence
 
 - Notebook section "Q4 — Properties listed as in danger".
-- `data/chart-data/q4_danger_by_region.csv`, `q4_danger_by_category.csv`, `q4_danger_by_region_category.csv`.
+- `data/chart-data/q4_danger_by_region.csv`, `q4_danger_by_category.csv`.
+- `data/chart-data/q4_danger_by_region_category.csv` (Datawrapper grouped bars: `region, Cultural, Natural, Mixed`, percentages to 2 dp); validation in `documentation/q4-validation-report.md`.
 - Percentages use known-status properties as denominators; counts do not exceed denominators and lie within 0–100%.
 
 ### Limitations
 
 - Danger status is a snapshot of the official list; it does not measure historical danger, all conservation threats or future risk.
 - Several groups are small (for example Arab States Natural 0 of 8, Africa Mixed 0 of 5), so their percentages are fragile.
+- Region-category cells with fewer than 10 properties: Africa Mixed (5), Arab States Natural (8), Arab States Mixed (3), Latin America and the Caribbean Mixed (8). One property changes these percentages by 12.5-33.3 points; they should not be ranked or interpreted.
 - Danger listing is an administrative status, and this analysis does not examine its causes.
