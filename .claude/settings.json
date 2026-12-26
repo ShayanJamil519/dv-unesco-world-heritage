@@ -8,7 +8,8 @@
       "Bash(.venv/bin/python -m jupyter nbconvert --to notebook --execute --inplace notebooks/04-data-visualization.ipynb)",
       "Bash(MPLBACKEND=Agg ../.venv/bin/python -)",
       "Bash(mv visualizations/final/q2-annual-inscriptions-small-multiples.png visualizations/final/q2_annual_inscriptions.png)",
-      "Bash(sed -i '' 's/q2-annual-inscriptions-small-multiples\\\\.png/q2_annual_inscriptions.png/' notebooks/04-data-visualization.ipynb)"
+      "Bash(sed -i '' 's/q2-annual-inscriptions-small-multiples\\\\.png/q2_annual_inscriptions.png/' notebooks/04-data-visualization.ipynb)",
+      "Bash(mv visualizations/final/JSIuq-unesco-world-heritage-sites-by-category-and-region-.png visualizations/final/q3_category_composition.png)"
     ]
   }
 }
