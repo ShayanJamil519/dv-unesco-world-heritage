@@ -79,7 +79,7 @@
 
 - Notebook section "Q4 — Properties listed as in danger".
 - `data/chart-data/q4_danger_by_region.csv`, `q4_danger_by_category.csv`.
-- `data/chart-data/q4_danger_by_region_category.csv` (Datawrapper grouped bars: `region, Cultural, Natural, Mixed`, percentages to 2 dp); validation in `documentation/q4-validation-report.md`.
+- `data/chart-data/q4_danger_by_region_category.csv` (Datawrapper grouped bars: `region, Cultural, Natural, Mixed`, percentages to 2 dp).
 - Percentages use known-status properties as denominators; counts do not exceed denominators and lie within 0–100%.
 
 ### Limitations
